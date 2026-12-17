@@ -22,14 +22,14 @@ nombre,grupo,url,estado,detalle
 88 Stereo (720p) [Not 24/7],Music,http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8,vivo,HLS ok
 98.1 Pearl FM (720p),Music,https://live2.tensila.com/pearl-v-1.pearlfm/hls/live/mystream.m3u8,vivo,HLS ok
 360TuneBox (1080p),Music,https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8,vivo,HLS ok
-+MaisUm (720p),Entertainment;General;Movies;Music,https://stream.ichibansys.com:3230/hybrid/play.m3u8,muerto,HTTP 500
++MaisUm (720p),Entertainment;General;Movies;Music,https://stream.ichibansys.com:3230/hybrid/play.m3u8,vivo,HLS ok
 A1 (576p),Music,http://58.147.140.106:8000/play/a0ji/index.m3u8,vivo,HLS ok
 A2i Music (720p) [Not 24/7],Music,https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8,vivo,HLS ok
 Aaryaa TV (1080p),Music,https://stream.ottlive.co.in/aryatvtamil/index.m3u8,vivo,HLS ok
 Abdulmajeed Abdullah (1080p),Music,https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8,muerto,HTTP 404
 ACE Country Radio KPVM-LD (480p),Music,https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8,vivo,HLS ok
 Activa TV (720p),Music,https://streamtv.mediasector.es/hls/activatv/index.m3u8,vivo,HLS ok
-ACW UG TV (480p),General;Music,https://live.acwugtv.com/hls/stream.m3u8,muerto,URLError: timed out
+ACW UG TV (480p),General;Music,https://live.acwugtv.com/hls/stream.m3u8,muerto,RemoteDisconnected: Remote end closed connection without response
 Adria Music Television,Music,https://adriaapp.b-cdn.net/1080p/index.m3u8,muerto,HTTP 403
 AE Radio TV (720p) [Not 24/7],Music,https://tls-cl.cdnz.cl/aeradio/live/playlist.m3u8,muerto,HTTP 404
 AFN TV (720p),Music,https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8,vivo,HLS ok
@@ -92,7 +92,7 @@ BRIDGE Vostok (720p) [Geo-blocked],Music,https://bridgemedia-hls.cdnvideo.ru/hls
 BTA TV (720p),Music,https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8,vivo,HLS ok
 Buenisima Radio TV,Music,https://canal.mediaserver.com.co/live/buenisimatv.m3u8,vivo,HLS ok
 Busuioc TV (1080p),Music,https://live.busuioctv.md/hls/busuioctv/index.m3u8,vivo,HLS ok
-Cadena Elite Granada (720p) [Not 24/7],Music,https://cloudvideo.servers10.com:8081/8004/index.m3u8,vivo,HLS ok
+Cadena Elite Granada (720p) [Not 24/7],Music,https://cloudvideo.servers10.com:8081/8004/index.m3u8,muerto,HTTP 404
 California Music Channel (1080p),Music,https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8,vivo,HLS ok
 Canal 3 KMK TV (720p),Music,https://live20.bozztv.com/giatv/giatv-KMKTV/KMKTV/chunks.m3u8,muerto,URLError: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)
 CCTV-11 (720p),Music,http://74.91.26.218:82/live/cctv11hd.m3u8,vivo,HLS ok
@@ -102,10 +102,10 @@ CEACOM TV (1080p) [Not 24/7],General;Lifestyle;Music;News,https://eu1.servers10.
 Celeb TV UK (1080p),Entertainment;Music,https://tv.phil.rocks/live/stream.m3u8,vivo,HLS ok
 Chamame TV,Music,https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8,vivo,HLS ok
 Chocolate FM (720p),Music,https://5eaccbab48461.streamlock.net:1936/8180/8180/playlist.m3u8,vivo,HLS ok
-City Eden Birma Play [Not 24/7],Music,https://cityeden.catcast.tv/content/34364/index.m3u8,muerto,HTTP 503
-City Eden Classic Music [Not 24/7],Music,https://cityeden.catcast.tv/content/47400/index.m3u8,muerto,HTTP 503
-City Eden Play [Not 24/7],Music,https://cityeden.catcast.tv/content/34100/index.m3u8,muerto,HTTP 503
-City Eden Sirtaki TV [Not 24/7],Music,https://cityeden.catcast.tv/content/46421/index.m3u8,muerto,HTTP 503
+City Eden Birma Play [Not 24/7],Music,https://cityeden.catcast.tv/content/34364/index.m3u8,vivo,HLS ok
+City Eden Classic Music [Not 24/7],Music,https://cityeden.catcast.tv/content/47400/index.m3u8,vivo,HLS ok
+City Eden Play [Not 24/7],Music,https://cityeden.catcast.tv/content/34100/index.m3u8,vivo,HLS ok
+City Eden Sirtaki TV [Not 24/7],Music,https://cityeden.catcast.tv/content/46421/index.m3u8,vivo,HLS ok
 City TV (Bulgaria) (576p) [Not 24/7],Music,https://tv.city.bg/play/tshls/citytv/index.m3u8,vivo,HLS ok
 CKNO-FM (616p),Music,https://videostream.jpbgdigital.com/NOWTV.m3u8,vivo,HLS ok
 Claro Musica TV (1080p),Music,http://45.171.64.30:6060/play/a010,vivo,application/octet-stream ok
@@ -192,18 +192,15 @@ Folx Slovenija,Music,https://folxsloapp.b-cdn.net/1080p/index.m3u8,muerto,HTTP 4
 FomixTV (1080p),General;Music;Public,https://stream.fomixmedia.nl/FomixTV/video.m3u8,vivo,HLS ok
 FON Music (576p),Music,http://185.121.1.163:8083/THTMusic/index.m3u8,vivo,HLS ok
 Fuego TV [Not 24/7],Music,https://streamunoapp.com:3553/live/cromtvlive.m3u8,vivo,HLS ok
-Fun Vision (1080p),Music,https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8,muerto,HTTP 404
+Fun Vision (1080p),Music,https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8,vivo,HLS ok
 FUSION TV (1080p),Music,https://edge20.vedge.infomaniak.com/livecast/ik:fusiontv/manifest.m3u8,vivo,HLS ok
-Galactica TV,Music,https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8,muerto,HTTP 404
+Galactica TV,Music,https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8,vivo,HLS ok
 Galaxy TV (Uganda) (720p) [Not 24/7],Music,https://stream.castr.com/6463248048d6cd3e143655b2/live_43351ad0f3b411ed81c78fcc31887c54/index.fmp4.m3u8,muerto,HTTP 404
-GEM 24B,Music,https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202,muerto,HTTP 403
-GEM Mifa,Music,https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202,muerto,HTTP 403
-GEM Mifa +,Music,https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202,muerto,HTTP 403
 Genial TV (720p),Music,https://v1.tustreaming.cl/genialtv/index.m3u8,vivo,HLS ok
 Gex TV (1080p),Entertainment;Music,https://live20.bozztv.com/akamaissh101/ssh101/gextvaccess/playlist.m3u8,muerto,URLError: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)
 Gigant FM (720p),Music,https://video.uitzending.tv:19360/gigantfm/gigantfm.m3u8,vivo,HLS ok
 GMTV (1080p),Music,https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341,muerto,HTTP 404
-GO TV (720p),Entertainment;Music,https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8,vivo,HLS ok
+GO TV (720p),Entertainment;Music,https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8,muerto,HTTP 404
 Gugak TV (1080p),Music,https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8,vivo,HLS ok
 H!t Music Channel (576i),Music,http://91.235.165.117:8001/play/a01e/index.m3u8,vivo,HLS ok
 Happy Radio TV (1080p),Music,https://tv.mediacp.eu:8081/happyradio/index.m3u8,vivo,HLS ok
@@ -248,7 +245,7 @@ JooMusic (720p),Music,https://livecdn.live247stream.com/joomusic/tv/playlist.m3u
 Jordan Songs (1080p),Music,https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8,vivo,HLS ok
 JRTV Jarviradio (720p),Music,https://streamer.radiotaajuus.fi/memfs/47f113bf-04ea-493b-a9d4-52945fd9db31.m3u8,vivo,HLS ok
 Juice TV (1080p) [Not 24/7],Music,https://juicex.nz/hls/mystream.m3u8,muerto,URLError: [Errno -2] Name or service not known
-K100 (1080p),Music,https://k100streymi.mbl.is/beint/k100/index.m3u8,vivo,HLS ok
+K100 (1080p),Music,https://k100streymi.mbl.is/beint/k100/index.m3u8,muerto,InvalidURL: URL can't contain control characters. '/beint/k100/�\x06ʏA��\x02\x00\x00' (found at least '\x06')
 KandelaTV (480p),Music,https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8,muerto,HTTP 404
 Karaoke Channel,Music,https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8,vivo,HLS ok
 Karibena (720p),Music,http://187.102.210.46/KARIBENA/index.m3u8,vivo,HLS ok
@@ -260,12 +257,12 @@ Klape i Tambure TV (1080p),Music,https://stream.cmctv.hr:49998/kit/live.m3u8,viv
 Klara (720p),Music,https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8,vivo,HLS ok
 KN Music TV (1080p),Music,https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8,muerto,HTTP 403
 KpopTV Play (720p),Music,https://live.kpoptv.top/cdn/index.m3u8,vivo,HLS ok
-Kral Pop TV (720p),Music,https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8,muerto,HTTP 403
+Kral Pop TV (720p),Music,https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web,vivo,HLS ok
 Kronehit (1080p),Music,https://bitcdn-kronehit.bitmovin.com/v2/hls/playlist.m3u8,vivo,HLS ok
 Kuriakos Music (1080p),Music,http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8,vivo,HLS ok
 La 98.1 TV (720p) [Not 24/7],Music,https://6019dcac4147f.streamlock.net:9443/la98/Invosa/playlist.m3u8,muerto,URLError: timed out
 La 100 (1080p),Music,https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8,vivo,HLS ok
-La Clave (720p),Music,https://unlimited1-cl-isp.dps.live/laclavetv/laclavetv.smil/playlist.m3u8,vivo,HLS ok
+La Clave (720p),Music,https://unlimited1-cl-isp.dps.live/laclavetv/laclavetv.smil/playlist.m3u8,muerto,HTTP 404
 La Elegida Television,Music,https://stmv.gmpro.top/laelegidatv/laelegidatv/playlist.m3u8,vivo,HLS ok
 La Fabulosa TV (720p),Music,https://eu1.servers10.com:8081/8004/index.m3u8,vivo,HLS ok
 La Granja TV (1080p),Music,https://oracle.streaminghd.cl/8126/8126/playlist.m3u8,vivo,HLS ok
@@ -290,8 +287,8 @@ Lobo TV (720p),Music,https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/pla
 Look Thoong TV (720p) [Not 24/7],Music,https://livefta.malimarcdn.com/ftaedge00/lookthoongtv.sdp/playlist.m3u8,vivo,HLS ok
 Los Angeles TV Radio,Music,https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8,vivo,HLS ok
 Love TV (1080p) [Not 24/7],Music,https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8,muerto,HTTP 404
-LRT Klasika (1080p),Music,https://stream-live.lrt.lt/klasika/master.m3u8,muerto,HTTP 404
-LRT Opus (1080p),Music,https://stream-live.lrt.lt/opus/master.m3u8,muerto,HTTP 404
+LRT Klasika (1080p),Music,https://stream-live.lrt.lt/klasika/master.m3u8,vivo,HLS ok
+LRT Opus (1080p),Music,https://stream-live.lrt.lt/opus/master.m3u8,vivo,HLS ok
 M1 (Ukraine) (1080p),Music,http://dtv.vol.net.ua/M1-HD/index.m3u8,muerto,URLError: timed out
 m2o TV (1080p),Music,https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8,vivo,HLS ok
 M6 Music (1080p),Music,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8,vivo,HLS ok
@@ -350,7 +347,7 @@ Montones TV (720p) [Not 24/7],Music,https://183.giatvcdn.com/ssh101/ssh101/monto
 Mooz Dance HD,Music,http://91.235.165.117:8001/play/a07s/index.m3u8,vivo,HLS ok
 Mooz Hits,Music,http://91.235.165.117:8001/play/a06g/index.m3u8,vivo,HLS ok
 Mooz Ro!,Music,http://91.235.165.117:8001/play/a06f/index.m3u8,vivo,HLS ok
-Mosaique FM (1080p),Music,https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR,vivo,HLS ok
+Mosaique FM (1080p),Music,https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR,muerto,HTTP 404
 Movie Music by Stingray (1080p),Music,https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8,vivo,HLS ok
 MTV Biggest Pop (1080p),Music,https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8,vivo,HLS ok
 MTV Biggest Pop BR (1080p),Music,https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8,vivo,HLS ok
@@ -359,7 +356,7 @@ MTV Biggest Pop LatAm (1080p),Music,https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f
 MTV Classic BR (720p),Music,https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8,vivo,HLS ok
 MTV Classic CA (720p),Music,https://jmp2.uk/plu-654100b4bdf3cf0008aa49c7.m3u8,vivo,HLS ok
 MTV Classic LatAm (720p),Music,https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8,vivo,HLS ok
-MTV Flow Latino (720p),Music,https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8,vivo,HLS ok
+MTV Flow Latino (720p),Music,https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8,muerto,TimeoutError: The read operation timed out
 MTV Flow Latino LatAm (720p),Music,https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8,vivo,HLS ok
 MTV Live (1080p),Music,http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8,vivo,HLS ok
 MTV Spankin' New (1080p),Music,https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8,vivo,HLS ok
@@ -393,7 +390,7 @@ Navahang TV (720p),Music,https://hls.navahang.live/hls/stream.m3u8,vivo,HLS ok
 NEW K-POP (1080p),Music,https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus,vivo,HLS ok
 Next HD (480p),Movies;Music,https://live.enhdtv.com:19360/nexthd/nexthd.m3u8,vivo,HLS ok
 NH BollyRaga (1080p),Music,https://jmp2.uk/stvp-IN460001373,vivo,HLS ok
-Nidae AlIslam Radio (1080p),Music,https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8,muerto,HTTP 404
+Nidae AlIslam Radio (1080p),Music,https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8,vivo,HLS ok
 NogoumFMTV (672p) [Not 24/7],Music,https://nogoumtv.nrpstream.com/hls/stream.m3u8,muerto,HTTP 403
 Noroc TV,Music,https://media.noroc.tv/noroc/bitrate_1080p.m3u8,vivo,HLS ok
 Now 70s (720p),Music,https://lightningnow70-samsungau.amagi.tv/playlist.m3u8,vivo,HLS ok
@@ -415,7 +412,7 @@ Ocko Gold (540p),Music,https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playl
 Ocko Star,Music,https://dash4.antik.sk/live/test_ocko_star/playlist.m3u8,vivo,HLS ok
 ON FM (720p),Music,https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8,vivo,HLS ok
 ON Music (1080p),Music,https://freem3u.xyz/api/live/play.m3u8?vid=185,vivo,HLS ok
-Onda Valencia TV (720p),Music;News,https://cloudvideo.servers10.com:8081/8116/index.m3u8,muerto,HTTP 404
+Onda Valencia TV (720p),Music;News,https://cloudvideo.servers10.com:8081/8116/index.m3u8,vivo,HLS ok
 Ondambiental TV (360p),Culture;Music,https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8,muerto,HTTP 403
 One Adria,Music,https://oneadriaapp.b-cdn.net/1080p/index.m3u8,muerto,HTTP 403
 One Music Television,Music,https://oneapp.b-cdn.net/1080p/index.m3u8,muerto,HTTP 403
@@ -494,6 +491,7 @@ Radio FM Mundo Quito (1080p),Music,https://video2.makrodigital.com/fmmundo/fmmun
 Radio Fx Net (720p),Music,https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8,vivo,HLS ok
 Radio Hit FM TV (720p),Music,https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a02-4f8c8677d565/0.m3u8,vivo,HLS ok
 Radio Ideal (720p) [Not 24/7],Music,https://www.idealfm104-7.com/hls/0/stream.m3u8,vivo,HLS ok
+Radio Italia TV (576p),Music,https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8,vivo,HLS ok
 Radio JND (1080p),Music,https://radiojnd.cdn.hostin.cc/radiojnd/playlist.m3u8,vivo,HLS ok
 Radio Karolina TV (720p),Music,https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9e-218069b864d1/0.m3u8,vivo,HLS ok
 Radio La Kalle 96.9 FM Bogota (1080p),Music,http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8,muerto,URLError: timed out
@@ -578,7 +576,7 @@ Sangeet Bhojpuri (576p),Music,https://fta.ektv.in/live/349/master.m3u8,vivo,HLS 
 Sangeet Marathi (720p),Music,https://cdn.pishow.tv/ott/live/1229/master.m3u8,vivo,HLS ok
 SanjuaneraTV (1080p),Music,https://live.obslivestream.com/sanjuanera/index.m3u8,vivo,HLS ok
 Scorch TV (1080p),Music,https://w6oy7x7jlxrg-hls-live.5centscdn.com/MandETV/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8,vivo,HLS ok
-Sensacion Costa (1080p),Music,https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8,vivo,HLS ok
+Sensacion Costa (1080p),Music,https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8,muerto,HTTP 500
 Shanson TV SD (576p),Music,http://catchup.videoline.ru/shanson/index.m3u8,vivo,HLS ok
 Shemaroo Filmi Gaane (1080p),Movies;Music,https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8,muerto,HTTP 403
 ShowVen TV (720p),Culture;Music,https://cdnbarinas.tvzamora.com/showven/index.m3u8,vivo,HLS ok
@@ -587,7 +585,7 @@ Sky Folk TV (720p) [Not 24/7],Music,https://eu.live.skyfolk.mk/live.m3u8,vivo,HL
 Slager Muzika,Music,https://stream-23.mazana.tv/slagrmuzika.m3u8s,vivo,HLS ok
 Slager Original,Music,https://stream-13.mazana.tv/slagroriginal.m3u8s,vivo,HLS ok
 Slager TV,Music,http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8,vivo,HLS ok
-Smart Radio (576p),Music,https://streamw.m.ro/Regie/radio.stream/chunklist.m3u8,muerto,InvalidURL: URL can't contain control characters. '/Regie/radio.stream/��(r�\x05\x00\x00' (found at least '\x05')
+Smart Radio (576p),Music,https://streamw.m.ro/Regie/radio.stream/chunklist.m3u8,muerto,"InvalidURL: URL can't contain control characters. '/Regie/radio.stream/翣�\x03L3<��TK����1�*<M�t��)�\x9a��5i�k""\\\x13�\x0"
 Smash Radio TT (720p),Entertainment;Music,https://nginx.smashradiott.com/hls/program/master.m3u8,vivo,HLS ok
 Sol Musica (720p),Music,https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8,vivo,HLS ok
 Solo Bailalo (480p),Music,https://5ff3d9babae13.streamlock.net/8000/8000/playlist.m3u8,vivo,HLS ok
@@ -627,7 +625,7 @@ Stingray The Spa (1080p),Music,https://lotus.stingray.com/manifest/ose-122ads-mo
 Stingray TikTok Radio (1080p),Music,https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?ads.xumo_channelId=88814594,vivo,HLS ok
 Stingray Today's K-Pop (1080p),Music,https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8,vivo,HLS ok
 Stingray Today's Latin Pop (1080p),Music,https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8,vivo,HLS ok
-Strana FM (720p),Music,https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8,vivo,HLS ok
+Strana FM (720p),Music,https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8,muerto,TimeoutError: The read operation timed out
 Stryk TV (1080p),Music,https://fffffff110156200.tvustream.com:8298/ryfy.m3u8,muerto,URLError: [Errno -2] Name or service not known
 StuBru (1080p),Music,https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.m3u8,vivo,HLS ok
 Super Q Panama (1080p),Music,https://vcp8.myplaytv.com:1936/superq/superq/playlist.m3u8,vivo,HLS ok
@@ -644,7 +642,7 @@ Tele Dominicana TV (720p) [Not 24/7],Music,https://vdopanel.jlahozconsulting.com
 Tele Zoukla,Music,https://vdo.pro-fhi.net:3228/stream/play.m3u8,vivo,HLS ok
 Teleangol Radio (720p),Music,https://pantera1-100gb-cl-movistar.dps.live/teleangolradio/teleangolradio.smil/playlist.m3u8,vivo,HLS ok
 TeleHit (1080p),Music,http://186.148.196.100:8000/play/a01s,vivo,application/octet-stream ok
-Telehit Musica,Music,http://190.61.55.34:2401/play/a06t/index.m3u8,muerto,HTTP 403
+Telehit Musica,Music,http://190.61.55.34:2401/play/a06t/index.m3u8,muerto,URLError: timed out
 TeleMusik Senegal (720p),Music,https://58c04fb1d143f.streamlock.net/rezopropartner_1_live/rezopropartner_1_live/playlist.m3u8,muerto,HTTP 404
 Tequila Music TV,Music,https://stream.tequilamusic.net/hls/tequila_tv.m3u8,vivo,HLS ok
 Tezaur TV (576i),Music,https://tezaurtv.md/stream/index.m3u8,vivo,HLS ok
@@ -663,7 +661,7 @@ TMA (1080p),Music,http://hls.tmacaraibes.com/live/index.m3u8,vivo,HLS ok
 TMF (1080p),Classic;Music,https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8,vivo,HLS ok
 Today Radio (720p),Music,https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8,vivo,HLS ok
 Top Latino TV,Music,http://38.87.224.20:2220/play/a02b/index.m3u8,muerto,URLError: timed out
-TopEstrada TV (720p),Music,http://live.topestrada.com/live/topestrada/playlist.m3u8,vivo,HLS ok
+TopEstrada TV (720p),Music,http://live.topestrada.com/live/topestrada/playlist.m3u8,muerto,TimeoutError: timed out
 Topical Moon RD (720p) [Not 24/7],Music,https://sistemastr.tropicalmoonmedia.com/live/56BE17DB16EB76C9F2DDB8346F4DFA4E/30.m3u8,vivo,HLS ok
 Totalmusic 80s (720p),Music,https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8,vivo,HLS ok
 Totalmusic 2000s (720p),Music,https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8,vivo,HLS ok
@@ -718,7 +716,7 @@ TV Exitos (720p),Music,https://streaming.grupomediosdelnorte.com:19360/tvexitos/
 TV Peruanisima (720p),Music,https://k20.usastreams.com:8081/tvperuanisima/index.m3u8,vivo,HLS ok
 TV Rodina (1080p),Music,https://shift03.isp.bg/RodinaTV/index.m3u8,vivo,HLS ok
 TVOMIX (1080p),Music,https://cloud.tvomix.com/TVOMIX/index.m3u8,vivo,HLS ok
-TVONE Nicaragua (720p) [Not 24/7],Music,https://hdbox.chunklistv.com/live?stream=tvone,vivo,video/x-flv ok
+TVONE Nicaragua (720p) [Not 24/7],Music,https://hdbox.chunklistv.com/live?stream=tvone,muerto,TimeoutError: The read operation timed out
 TVR Folclor (1440p),General;Music,https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8,vivo,HLS ok
 TVS Music Network (720p),Music,https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8,vivo,HLS ok
 TVUNO (720p),Music,https://streamtv.onliv3.online:1936/karibtv/karibtv/playlist.m3u8,vivo,HLS ok
@@ -756,7 +754,7 @@ Video Rola (1080p),Music,https://d3b2epqdk0p7vd.cloudfront.net/out/v1/8a448b5e16
 Video Tour Channel,Music,https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8,vivo,HLS ok
 Vijay Takkar APAC (1080p),Music,https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd,vivo,application/dash+xml ok
 Vinh Long TV 5 (1080p),Culture;Entertainment;Music;News,https://freem3u.xyz/api/live/play.m3u8?vid=91,vivo,HLS ok
-Vintage Music (720p),Music,https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8,vivo,HLS ok
+Vintage Music (720p),Music,https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8,muerto,HTTP 403
 VIP TV (720p),Music,https://ed5ov1.live.opencaster.com/bkyqeDgfaukC/index.m3u8,muerto,HTTP 404
 Vision Beats (720p),Music,http://a-edge.bliscdn.com/Visionbeats/index.m3u8,vivo,HLS ok
 Vision Television (720p),Music,https://cloudvideo.servers10.com:8081/8016/index.m3u8,vivo,HLS ok
